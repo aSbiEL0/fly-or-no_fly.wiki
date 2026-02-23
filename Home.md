@@ -16,4 +16,5 @@ This wiki documents a Raspberry Pi project that turns a tiny computer and a 2.1
 - [[Status CSV Logger]] – logging hourly status data (`fpv_board/logging/csv_logger.py`)
 - [[SMTP Email Notification]] – sending warning emails (`fpv_board/notify/smtp_email.py`)
 - [[State Store]] – persisting state across runs (`fpv_board/state/state_store.py`)
-- [[Systemd Units]] – running the updater automatically (service & timer)
+- [[Systemd Units]] – running the updater automatically (service & tim
+- [[Configuration]] – adjusting location, display and thresholds in `fpv_board/config.json
